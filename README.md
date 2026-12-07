@@ -1,4 +1,4 @@
-# Alex | ML Engineer — Banking & Finance Focus
+# Alex | ML & AI Engineer
 
 I build production-ready machine learning systems for the financial domain — credit, fraud, AML and
 investment analysis — from raw data to deployed models, designed to be reproducible, testable and
