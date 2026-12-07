@@ -37,6 +37,7 @@ performance in mind before model complexity.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
 
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-764ABC?style=flat&logo=lightgbm&logoColor=white)
@@ -98,21 +99,6 @@ buy & hold — and it documents exactly why.
 
 24 Python agents (stdlib-only), a permission gate for irreversible actions, and a verifiable backlog.
 Provider-agnostic: any coding agent that can run shell commands can use it.
-
----
-
-## In development
-
-A **portfolio manager** system to decide when to reinvest and when to withdraw — built on the
-evaluation rigour and backtest discipline of Stock-Market-Prediction.
-
----
-
-## Positioning
-
-I design ML systems that remain stable under real-world constraints: shifting data distributions,
-imperfect labels, and production latency. I don't optimise notebooks — I design systems that survive
-production, and I measure them honestly.
 
 ---
 
