@@ -47,8 +47,8 @@ performance in mind before model complexity.
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Palantir](https://img.shields.io/badge/Palantir-101820?style=flat&logo=palantir&logoColor=white)
-![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-000000?style=flat&logo=microsoftcopilot&logoColor=white)
+![Palantir](https://img.shields.io/badge/Palantir-000000?style=flat&logoColor=white)
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft_Copilot-258FFA?style=flat&logo=microsoft&logoColor=white)
 
 **Certified:** Microsoft Azure Data Fundamentals · Power BI (DAX)
 [Credly](https://www.credly.com/users/alejandro-cancelas-chapela/badges#credly) ·
